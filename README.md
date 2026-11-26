@@ -27,7 +27,7 @@ claude mcp add --transport http ensenia https://ensenia.online/mcp --header "Aut
 
 Si ya tenés conectado EnsenIA en claude.ai (Conectores), no hace falta conectarlo dos veces: las skills usan las mismas herramientas.
 
-## Qué trae (v0.18)
+## Qué trae (v0.19)
 
 | Skill | Comando | Para qué |
 |---|---|---|
@@ -39,6 +39,7 @@ Si ya tenés conectado EnsenIA en claude.ai (Conectores), no hace falta conectar
 | `replicar-mercado` | `/replicar` | Lleva una oferta validada a otro país o idiomas: crea el mercado con el buscador de países (uno o varios idiomas), traduce la tienda por bloques idioma por idioma, carga la entrega traducida, completa el checklist y la sale a testear con métricas separadas (plan Pro). |
 | `auditoria-nocturna` | `/auditoria` | Compara la semana con la memoria, da veredicto a los creativos, registra y poda lecciones y deja acciones para aprobar. |
 | `escalar-campanas` | `/escalar` | Escalar, sostener o recortar campañas con reglas fijas sobre ROAS y CPA reales; cada cambio de presupuesto, como acción. |
+| (metodología `bot_de_escala`) | `/bot-escala` | Bot de escala por tramo (plan Enterprise): arma con vos la rutina programada que, en cada pasada, le pide a EnsenIA qué hacer con cada conjunto de testeo 1:1:1 y cada CBO de ganadoras 1:1:X y cambia el presupuesto en Meta sólo en modo real. Lo ves y lo controlás en Cerebro → Bot de escala. |
 | `quiz-de-venta` | `/quiz` | Landing en formato quiz: preguntas que terminan en el resultado con el producto, embudo pregunta por pregunta y página contra quiz. |
 | `test-ab` | `/testab` | Test A/B de una landing: un cambio por vez, reparto, resultado con la significancia que calcula EnsenIA y cierre con la ganadora. |
 | `cierre-diario` | `/cierre` | Números del día, alertas con reglas fijas y hasta 3 acciones propuestas. |

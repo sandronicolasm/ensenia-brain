@@ -21,6 +21,7 @@ Si en esta conversación no corrió `brain-arranque`, leé `ver_brief` (CPA obje
 - Una lección activa del área `campanas` manda: citala.
 
 ## 2b. Criterio antes de proponer subir
+- **Bot de escala:** si la tienda es Enterprise y tiene el bot prendido (`bot_de_escala`), lo que está en sus campañas lo maneja el bot: no propongas `ajustar_presupuesto` para esos conjuntos ni para esas CBO. Para instalarlo o revisarlo, `/bot-escala`.
 - **No abras la canilla con creativos cansados:** si los ganadores que sostienen ese presupuesto están cansados (`metodologia` → `metricas`, «Cansancio de los ganadores»), primero el relevo y después el volumen.
 - Un día suelto no decide: 3 días completos, y nada en las 48 h después de un cambio.
 - La escala se maneja desde arriba (presupuesto o tope de la campaña) o sumando conjuntos con ganadores; adentro no se pausan anuncios ni se edita segmentación o link.
